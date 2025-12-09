@@ -1,13 +1,13 @@
 # Govinhood Photography Portfolio
 
-[![Live Site](https://img.shields.io/badge/Live-Site-success)](https://govinhood.github.io/)
+[![Live Site](https://img.shields.io/badge/Live-Site-success)](https://govinhood.github.io/s)
 [![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-blue)](https://pages.github.com/)
 
 Professional photography portfolio website for **Govinda Sharma** (govinhood), showcasing work in nature, street, heritage, wildlife, portrait, and night photography.
 
 ## 🌐 Live Website
 
-Visit the live site: [https://govinhood.github.io/](https://govinhood.github.io/)
+Visit the live site: [https://govinhood.github.io/](https://govinhood.github.io/s)
 
 ## 📸 About the Photographer
 
